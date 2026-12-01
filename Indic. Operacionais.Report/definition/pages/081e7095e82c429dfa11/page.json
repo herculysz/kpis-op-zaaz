@@ -1,0 +1,10 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "081e7095e82c429dfa11",
+  "displayName": "VelocidadeReparo_tooltip",
+  "displayOption": "ActualSize",
+  "height": 382,
+  "width": 400,
+  "visibility": "HiddenInViewMode",
+  "type": "Tooltip"
+}

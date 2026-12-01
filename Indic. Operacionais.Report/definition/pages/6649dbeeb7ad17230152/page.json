@@ -1,0 +1,10 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "6649dbeeb7ad17230152",
+  "displayName": "GarantiaInsta_tooltip",
+  "displayOption": "ActualSize",
+  "height": 350,
+  "width": 340,
+  "visibility": "HiddenInViewMode",
+  "type": "Tooltip"
+}

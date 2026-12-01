@@ -1,0 +1,10 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "1a4ab863f71fb67cb636",
+  "displayName": "ReincidenciaReparo_tooltip",
+  "displayOption": "ActualSize",
+  "height": 271,
+  "width": 318,
+  "visibility": "HiddenInViewMode",
+  "type": "Tooltip"
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "2c060e3f4b180e0dbc1d",
+  "displayName": "CumpAgenda_tooltip",
+  "displayOption": "ActualSize",
+  "height": 285,
+  "width": 365,
+  "visibility": "HiddenInViewMode",
+  "type": "Tooltip"
+}

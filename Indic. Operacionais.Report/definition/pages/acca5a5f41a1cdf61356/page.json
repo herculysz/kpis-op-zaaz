@@ -1,0 +1,10 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "acca5a5f41a1cdf61356",
+  "displayName": "Eficacia_tooltip",
+  "displayOption": "ActualSize",
+  "height": 266,
+  "width": 320,
+  "visibility": "HiddenInViewMode",
+  "type": "Tooltip"
+}

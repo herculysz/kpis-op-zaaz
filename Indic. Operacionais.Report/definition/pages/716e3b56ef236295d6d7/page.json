@@ -1,0 +1,10 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "716e3b56ef236295d6d7",
+  "displayName": "ProdutividadeBruta_tooltip",
+  "displayOption": "ActualSize",
+  "height": 350,
+  "width": 315,
+  "visibility": "HiddenInViewMode",
+  "type": "Tooltip"
+}
